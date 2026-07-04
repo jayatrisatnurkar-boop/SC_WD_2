@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#141e30,#243b55);
+}
+
+.container{
+    width:420px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+h1{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+#display{
+    font-size:42px;
+    font-weight:bold;
+    margin:25px 0;
+    letter-spacing:2px;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+    color:white;
+}
+
+#start{
+    background:#28a745;
+}
+
+#pause{
+    background:#ffc107;
+    color:black;
+}
+
+#reset{
+    background:#dc3545;
+}
+
+#lap{
+    background:#007bff;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.laps{
+    margin-top:30px;
+    max-height:220px;
+    overflow-y:auto;
+}
+
+.laps h2{
+    margin-bottom:10px;
+}
+
+#lapList{
+    list-style:none;
+}
+
+#lapList li{
+    padding:10px;
+    margin:8px 0;
+    background:rgba(255,255,255,.15);
+    border-radius:8px;
+}
+
+@media(max-width:500px){
+
+.container{
+    width:95%;
+}
+
+#display{
+    font-size:28px;
+}
+
+button{
+    width:45%;
+}
+
+}
